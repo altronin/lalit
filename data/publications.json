@@ -135,6 +135,15 @@
       "link": "https://doi.org/10.1007/978-981-92-7594-6_21",
       "keywords": "Municipal solid waste, energy recovery, circular economy, sustainable engineering, waste-to-energy, South Asia",
       "journal": "Pathak, L., Pathak, D.R., Das, B. (2027). Municipal Solid Waste Characterization in Kathmandu Valley: Pathways for Energy Recovery and Emission Mitigation. In: Solanki, C.H., Chavda, J.T., Reddy, K.R., Agnihotri, A.K. (eds) Environmental Geotechnology, Recycled Waste Materials and Sustainable Engineering. EGRWSE 2026. Lecture Notes in Civil Engineering, vol 965. Springer, Singapore. https://doi.org/10.1007/978-981-92-7594-6_21"
+    },
+    {
+      "title": "Spatial assessment of soil erosion and sediment yield in secondary and tertiary river basins of Nepal using RUSLE–SDR modeling",
+      "authors": "Lalit Pathak",
+      "journal": "Journal of Mountain Science",
+      "link": "https://doi.org/10.1007/s11629-026-0554-3",
+      "abstract": "Soil erosion and sediment transport in the Siwalik–Terai transition zone of Nepal pose serious threats to agricultural productivity, flood risk mitigation, and the achievement of long-term land degradation neutrality. Although this landscape is widely acknowledged as ecologically fragile, integrated multi-basin evaluations that connect hillslope erosion processes to basin-scale sediment delivery are still limited. This study adopts an integrated RUSLE–SDR modelling framework to evaluate the spatial patterns of soil erosion and sediment yield across 16 river basins (c. 24 348 km2) in southern Nepal, with Google Earth Engine deployed for spatial data processing and analysis. The results show highly heterogeneous erosion distributions: basin-averaged soil loss varies from 2.47 to 30.69 t ha−1 yr−1, and the total annual sediment generation is estimated at approximately 40.12 million tonnes. While most of the study area (78.61%) is characterised by very low to low erosion, spatially restricted hotspots (15.25% of the landscape) contribute a disproportionately large share of total sediment output. The Rapti, Bagmati and Kankai basins are identified as primary sediment sources, controlled by complex physiography and strong hillslope–channel connectivity. The Topographic Wetness Index is a more robust predictor of soil loss than the Vegetation Health Index, indicating that terrain-mediated runoff concentration exerts stronger control than vegetation protection under intense monsoon rainfall. Land-use analysis further identifies barren land and cropland as the most erosion-vulnerable land categories. These findings provide quantitative evidence for spatially targeted watershed interventions, including targeted reforestation on steep slopes, erosion-control engineering in mapped hotspots, and conservation agriculture. This work delivers practical support for land degradation neutrality planning and sustainable watershed management in the region.",
+      "keywords": "Land degradation, RUSLE, Sediment Delivery Ratio, Sediment yield, Siwalik Hills, Watershed management",
+      "slug": ""
     }
   ]
 }
